@@ -15,7 +15,7 @@ export const SKILLS: Skill[] = [
     summary:
       "Framework <strong>front-end</strong> pour créer la partie visible d'une application web de façon <strong>structurée</strong> et <strong>maintenable</strong>.",
     icon: '🅰️',
-    level: 90,
+    level: 50,
     type: 'technical',
     article: {
       definition: `
@@ -58,7 +58,7 @@ C’est une application que j’ai réalisée en TypeScript avec Angular pour la
       `,
       evolution: `
       Aujourd'hui, je souhaite continuer à <strong>approfondir ma maîtrise d'Angular</strong> en m'intéressant à des sujets plus avancés comme la <strong>gestion de la performance</strong>, la <strong>mise en place de tests automatisés</strong> (avec des agents IA intégrés pour générer les <strong>tests unitaires</strong> et d'<strong>intégration</strong>), ou encore au <strong>développement d'applications mobiles</strong> avec <strong>Angular et Ionic</strong>.
-      Dans mes futurs projets personnels, je pense continuer à utiliser Angular, mais je reste ouvert à d'autres <strong>frameworks front-end</strong> comme <strong>Svelte</strong> pour du développement plus rapide et plus léger, ou encore <strong>React</strong> pour sa communauté et son fonctionnement, avec lequel je ne suis pas encore totalement à l'aise.
+      Dans mes futurs projets personnels, je pense continuer à utiliser Angular, mais je reste ouvert à d'autres <strong>frameworks front-end</strong> comme <strong>Next.js</strong> pour du développement plus rapide et plus léger, ou encore <strong>React</strong> pour sa communauté et son fonctionnement, avec lequel je ne suis pas encore totalement à l'aise.
       `,
       relatedProjects: [
         {
@@ -75,7 +75,7 @@ C’est une application que j’ai réalisée en TypeScript avec Angular pour la
     summary:
       "Framework back-end pour gérer les données, les traitements et les règles de fonctionnement d'une application.",
     icon: '☕',
-    level: 90,
+    level: 50,
     type: 'technical',
     article: {
       definition: `Java est un langage de programmation orienté objet.
@@ -163,7 +163,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
     summary:
       "Outils et méthodes de qualité pour vérifier automatiquement qu'une application fonctionne comme prévu.",
     icon: '🧪',
-    level: 95,
+    level: 75,
     type: 'technical',
     article: {
       definition: `
@@ -212,7 +212,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       definition: `
       Pour moi, la <strong>communication en mode projet</strong>, ce n'est pas seulement faire des points d'avancement. C'est surtout réussir à rendre les choses compréhensibles pour les bonnes personnes : expliquer ce qui est fait, ce qui bloque, ce qui reste flou, et parfois reformuler un besoin qui n'est pas encore totalement posé.
 
-      Je l'ai surtout appris sur le terrain. Entre les échanges avec un client en stage, les réunions avec des équipes métier ou les rituels d'équipe chez Weekera, j'ai compris qu'un projet avance mieux quand les informations circulent clairement. Même une bonne solution technique peut perdre beaucoup de valeur si elle est mal expliquée ou mal comprise.
+      Je l'ai surtout appris sur le terrain. Entre les échanges avec les équipes back-end, les réunions avec des équipes métier ou les rituels d'équipe chez Monabanq, j'ai compris qu'un projet avance mieux quand les informations circulent clairement. Même une bonne solution technique peut perdre beaucoup de valeur si elle est mal expliquée ou mal comprise.
       `,
       proofs: [
         {
@@ -222,8 +222,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
 
           `,
           result:
-            "Résultat : le projet est resté cadré malgré un départ compliqué, et les décisions prises en réunion nous ont servi de fil conducteur pendant la réalisation.",
-          link: '/real/iscod-monabanq',
+            "Résultat : le projet est resté cadré malgré un départ compliqué, et les décisions prises en réunion nous ont servi de fil conducteur pendant la réalisation."
         }
       ],
       selfCritique: `
@@ -261,37 +260,19 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       `,
       proofs: [
         {
-          title: 'Travail en binôme sur la refonte du site UPC',
+          title: 'Développeur web front-end chez Monabanq',
           description: `
-            Le projet UPC a été mené avec un autre stagiaire. Nous avons dû nous répartir les tâches, garder une cohérence sur le site et échanger régulièrement avec notre maître de stage pour ne pas avancer chacun dans une direction différente.
+            Lors de la conception de la page prime, qui permet aux clients de consulter la prime de bienvenue qu'ils ont obtenu lors de leur souscription à un compte bancaire, j'ai dû coordonner mon travail avec les différentes équipes : tout d'abord l'équipe qui définit les primes, avec laquelle j'ai réfléchi à une structure de données JSON et une manière efficace pour eux d'ajouter des primes, ainsi que l'équipe DATA qui sait où chaque client se trouve dans son processus d'obtention de la prime. Discuter avec les développeurs ainsi que les différentes équipes impliquées m'a permis de comprendre les enjeux techniques, et d'adapter la demande initiale.
           `,
           result:
-            "Résultat : cette première expérience m'a appris qu'un projet en binôme demande autant d'organisation que de technique.",
-          link: '/real/refonte-site-upc-jean-mermoz',
-        },
-        {
-          title: 'Collaboration avec plusieurs pôles sur la plateforme métier',
-          description: `
-            Sur la plateforme de consultation métier, le travail ne se limitait pas au développement. Il fallait échanger avec les équipes métier, le service informatique et les responsables des différents pôles pour ajuster les fonctionnalités et limiter les incompréhensions.
-          `,
-          result:
-            "Résultat : j'ai appris à intégrer plusieurs points de vue dans un même projet, même quand les attentes n'étaient pas toujours alignées au départ.",
-          link: '/real/plateforme-consultation-metier',
-        },
-        {
-          title: 'Travail dans une équipe produit chez Weekera',
-          description: `
-            Chez Weekera, j'ai travaillé dans une organisation agile avec des sprints, des daily meetings, des reviews et des échanges réguliers autour des User Stories. J'ai aussi participé à des sujets plus transverses autour de la qualité et des tests.
-          `,
-          result:
-            "Résultat : j'ai gagné en méthode dans ma manière de collaborer, notamment sur le partage d'informations et la prise en compte des impacts fonctionnels.",
-          link: '/real/applications-rh-paie-weekera',
+            "Résultat : cette première expérience m'a appris qu'un projet en équipe demande autant d'organisation que de technique.",
+          link: '/real/iscod-monabanq',
         },
       ],
       selfCritique: `
       J'aime être autonome, donc mon principal point de vigilance est de ne pas trop garder un sujet pour moi quand je pense pouvoir le résoudre seul. Dans une équipe, attendre trop longtemps avant de partager un blocage peut faire perdre du temps à tout le monde.
 
-      J'ai progressé sur ce point avec les projets en entreprise, surtout chez Weekera, où les rituels obligent à rendre visibles les difficultés et les avancées. Je dois continuer à garder ce réflexe, même sur des sujets où je me sens à l'aise.
+      J'ai progressé sur ce point avec les projets en entreprise, surtout chez Monabanq, où les rituels obligent à rendre visibles les difficultés et les avancées. Je dois continuer à garder ce réflexe, même sur des sujets où je me sens à l'aise.
       `,
       evolution: `
       Je veux continuer à devenir plus régulier dans ma manière de collaborer : mieux documenter ce que je fais, donner de la visibilité plus tôt, et ne pas attendre qu'un sujet soit terminé pour en parler.
@@ -300,21 +281,9 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       `,
       relatedProjects: [
         {
-          label: "Refonte du site de l'Unité de production culinaire (UPC) du Lycée Jean Mermoz",
-          link: '/real/refonte-site-upc-jean-mermoz',
-        },
-        {
-          label: 'Plateforme de consultation métier',
-          link: '/real/plateforme-consultation-metier',
-        },
-        {
-          label: 'Applications RH et paie chez Weekera',
-          link: '/real/applications-rh-paie-weekera',
-        },
-        {
-          label: "Pilotage de projet d'ingénierie du logiciel - O'Fit",
-          link: '/real/pilotage-projet-ofit',
-        },
+          label: "Réalisation de la page prime Monabanq",
+          link: 'https://www.monabanq.com/fr/ma-prime.html',
+        }
       ],
     },
   },
@@ -334,24 +303,6 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       `,
       proofs: [
         {
-          title: "Adaptation à un cahier des charges incomplet sur l'UPC",
-          description: `
-            Sur la refonte du site de l'UPC, le besoin de départ n'était pas totalement fiable. Il a fallu s'adapter au fil des échanges avec le client, reconstruire une direction cohérente et avancer malgré un cadre qui évoluait pendant le stage.
-          `,
-          result:
-            "Résultat : cette expérience m'a appris à rester souple face à un besoin mouvant, tout en gardant une méthode de travail claire.",
-          link: '/real/refonte-site-upc-jean-mermoz',
-        },
-        {
-          title: 'Adaptation à un contexte métier complexe autour du CRM',
-          description: `
-            Sur la plateforme de consultation métier, il fallait comprendre à la fois les données du CRM, les droits d'accès, les contraintes de sécurité et les besoins des différents pôles. Le projet demandait donc de s'adapter à un environnement métier sensible et pas uniquement à un sujet technique.
-          `,
-          result:
-            "Résultat : j'ai appris à avancer dans un contexte où la technique devait rester alignée avec des règles métier et des enjeux de confidentialité.",
-          link: '/real/plateforme-consultation-metier',
-        },
-        {
           title: 'Réalisation complète du projet PMT',
           description: `
             Pour l'étude de cas PMT, j'ai dû prendre en charge plusieurs dimensions du projet : conception, front-end Angular, back-end Spring Boot, base de données, tests, Docker, documentation et pipeline CI/CD.
@@ -359,15 +310,6 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
           result:
             "Résultat : ce projet m'a demandé d'être autonome sur l'organisation du travail et sur l'apprentissage des outils nécessaires pour livrer un ensemble cohérent.",
           link: '/real/ci-cd-deploy',
-        },
-        {
-          title: 'Montée en compétence chez Weekera',
-          description: `
-            Chez Weekera, je suis arrivé sur un produit existant, avec des technologies et un domaine métier que je ne connaissais pas encore, notamment Svelte, WQL, la paie, la DSN et les tests end-to-end.
-          `,
-          result:
-            "Résultat : j'ai appris à me repérer dans une base de code déjà en place, à comprendre les habitudes d'équipe et à progresser sur des sujets nouveaux sans repartir de zéro.",
-          link: '/real/applications-rh-paie-weekera',
         },
       ],
       selfCritique: `
@@ -382,24 +324,8 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       `,
       relatedProjects: [
         {
-          label: "Refonte du site de l'Unité de production culinaire (UPC) du Lycée Jean Mermoz",
-          link: '/real/refonte-site-upc-jean-mermoz',
-        },
-        {
-          label: 'Plateforme de consultation métier',
-          link: '/real/plateforme-consultation-metier',
-        },
-        {
           label: 'Intégration, industrialisation et déploiement de logiciel - PMT',
           link: '/real/ci-cd-deploy',
-        },
-        {
-          label: 'Applications RH et paie chez Weekera',
-          link: '/real/applications-rh-paie-weekera',
-        },
-        {
-          label: "Pilotage de projet d'ingénierie du logiciel - O'Fit",
-          link: '/real/pilotage-projet-ofit',
         },
       ],
     },
@@ -420,24 +346,6 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       `,
       proofs: [
         {
-          title: "Analyse d'un cahier des charges incorrect sur le projet UPC",
-          description: `
-            Sur la refonte du site UPC, le cahier des charges initial ne correspondait pas vraiment au besoin. Nous avons donc dû reprendre l'arborescence, questionner les attentes et reconstruire un cadre de travail plus fiable avec le client.
-          `,
-          result:
-            "Résultat : cette situation m'a appris à ne pas considérer un document comme automatiquement juste, même quand il sert de point de départ officiel.",
-          link: '/real/refonte-site-upc-jean-mermoz',
-        },
-        {
-          title: 'Analyse des données et des accès sur la plateforme métier',
-          description: `
-            Sur les outils liés au CRM, la rigueur était importante parce que les données étaient sensibles et que les rôles utilisateurs pouvaient avoir un impact direct sur la confidentialité des informations.
-          `,
-          result:
-            "Résultat : j'ai mieux compris l'importance de vérifier les droits, les flux de données et les conséquences possibles d'une fonctionnalité avant sa mise en place.",
-          link: '/real/plateforme-consultation-metier',
-        },
-        {
           title: `Structuration complète de l'étude de cas PMT`,
           description: `
             Sur PMT, j'ai dû concevoir le modèle de données, préparer les livrables, mettre en place les tests, dockeriser les applications et documenter le processus de déploiement. Le projet demandait une approche assez carrée pour rester cohérent de bout en bout.
@@ -445,15 +353,6 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
           result:
             "Résultat : j'ai renforcé ma capacité à organiser un projet technique complet et à vérifier sa qualité au-delà du simple développement des fonctionnalités.",
           link: '/real/ci-cd-deploy',
-        },
-        {
-          title: 'Qualité et tests dans un contexte applicatif existant',
-          description: `
-            Chez Weekera, j'ai travaillé sur du code existant, des corrections de bugs et des sujets de tests. Cela demandait de comprendre les impacts avant de modifier, surtout dans un domaine sensible comme la paie.
-          `,
-          result:
-            "Résultat : cette expérience m'a rendu plus attentif aux effets de bord, aux cas limites et à la qualité globale d'une évolution.",
-          link: '/real/applications-rh-paie-weekera',
         },
       ],
       selfCritique: `
@@ -468,24 +367,8 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       `,
       relatedProjects: [
         {
-          label: "Refonte du site de l'Unité de production culinaire (UPC) du Lycée Jean Mermoz",
-          link: '/real/refonte-site-upc-jean-mermoz',
-        },
-        {
-          label: 'Plateforme de consultation métier',
-          link: '/real/plateforme-consultation-metier',
-        },
-        {
           label: 'Intégration, industrialisation et déploiement de logiciel - PMT',
           link: '/real/ci-cd-deploy',
-        },
-        {
-          label: 'Applications RH et paie chez Weekera',
-          link: '/real/applications-rh-paie-weekera',
-        },
-        {
-          label: "Pilotage de projet d'ingénierie du logiciel - O'Fit",
-          link: '/real/pilotage-projet-ofit',
         },
       ],
     },
@@ -496,7 +379,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
     summary:
       `Langage informatique qui m'a notamment permis de programmer des jeux vidéo sur le cyberharcèlement.`,
     icon: '🐍',
-    level: 90,
+    level: 30,
     type: 'technical',
     article: {
       definition: `
@@ -525,6 +408,47 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
           label: "Développement d'un jeu vidéo sur le cyberharcèlement - Cybergarde",
           link: '/real/cybergarde',
         }
+      ],
+    },
+  },
+    {
+    name: "Sens de l'organisation",
+    slug: 'organisation',
+    summary:
+      'Compétence humaine pour planifier sa charge de travail ainsi que son environnement de travail.',
+    icon: '🧠',
+    level: 90,
+    type: 'soft',
+    article: {
+      definition: `
+      Pour moi, l'<strong>organisation du travail</strong> et la <strong>gestion du temps</strong>, c'est savoir découper un projet en étapes réalistes, choisir ce qui est prioritaire et garder une vision claire de ce qui reste à faire. Ça passe par une planification simple, des points d'avancement réguliers et une façon de travailler qui limite les imprévus de dernière minute.
+
+      Cette compétence m'est devenue indispensable dès que j'ai eu à mener plusieurs sujets en parallèle : développement, tests, documentation, déploiement. Sans cadre, on avance vite au début, puis on perd du temps à corriger ce qu'on avait laissé de côté.
+      `,
+      proofs: [
+        {
+          title: `Organisation du run à Monabanq`,
+          description: `
+           Mes premiers mois à Monabanq fûrent compliqués : j'étais trop perdu dans mes sujets, je manquais clairement d'organisation, et le traitement du run était ralenti de ce fait. Apprendre le métier et l'organiser étaient deux choses que j'avais dû mal à gérer simultanément. Cependant, prendre mes marques m'a permis de rapidement comprendre ce que je faisais et ce que je devais faire par la suite. J'ai organisé notamment mes tickets dans différentes catégories dans un tableau kanban, je triais les demandes urgentes dans des sous dossiers et gérer les tickets dans leur ordre de parution.
+          `,
+          result:
+            "Résultat : L'organisation de ma charge de travail était telle que je pouvais facilement traiter, relancer les sujets et les terminer le temps de la durée d'un sprint. Parfois même, je pouvais terminer ma semaine de tickets en un seul jour.",
+          link: '/real/ci-cd-deploy',
+        },
+      ],
+      selfCritique: `
+      J'ai compris les bases de l'organisation du travail, attention cependant à ne pas se laisser submerger par la quantité de travail.
+      `,
+      evolution: `
+      Je veux continuer à progresser en m'appuyant sur des méthodes concrètes : découpage en tâches courtes, estimations suivies et comparées au temps réel, revues d'avancement régulières et outils de suivi comme un tableau de tâches.
+
+      À terme, j'aimerais que cette organisation devienne un réflexe naturel, qui me laisse plus de temps pour la qualité plutôt qu'une contrainte supplémentaire.
+      `,
+      relatedProjects: [
+        {
+          label: 'Intégration, industrialisation et déploiement de logiciel - PMT',
+          link: '/real/ci-cd-deploy',
+        },
       ],
     },
   },
