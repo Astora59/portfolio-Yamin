@@ -58,7 +58,7 @@ C’est une application que j’ai réalisée en TypeScript avec Angular pour la
       `,
       evolution: `
       Aujourd'hui, je souhaite continuer à <strong>approfondir ma maîtrise d'Angular</strong> en m'intéressant à des sujets plus avancés comme la <strong>gestion de la performance</strong>, la <strong>mise en place de tests automatisés</strong> (avec des agents IA intégrés pour générer les <strong>tests unitaires</strong> et d'<strong>intégration</strong>), ou encore au <strong>développement d'applications mobiles</strong> avec <strong>Angular et Ionic</strong>.
-      Dans mes futurs projets personnels, je pense continuer à utiliser Angular, mais je reste ouvert à d'autres <strong>frameworks front-end</strong> comme <strong>Next.js</strong> pour du développement plus rapide et plus léger, ou encore <strong>React</strong> pour sa communauté et son fonctionnement, avec lequel je ne suis pas encore totalement à l'aise.
+      Dans mes futurs projets personnels, je pense continuer à utiliser Angular, mais je reste ouvert à d'autres <strong>frameworks front-end</strong> comme <strong>Next.js</strong> pour du développement plus rapide et plus léger, ou encore <strong>React</strong> pour sa communauté et son fonctionnement, avec lequel je ne suis pas encore totalement à l'aise. Pour l'instant, je perfectionne ma technique sur Angular dans la refonte de mon site RBX !
       `,
       relatedProjects: [
         {
@@ -90,7 +90,7 @@ Ce qui rend Spring Boot intéressant est son faible couplage (le service dépend
         {
           title: 'PMT – Project Management Tool',
           description:
-            "Réalisation d'une étude de cas pour le master chez ISCOD. Il s'agit d'un back-end avec Spring Boot permettant de gérer des utilisateurs, des projets, des tâches et des notifications via une API REST, avec une base de données PostgreSQL ainsi qu'un front-end avec Angular et Tailwind.",
+            "Réalisation d'une étude de cas pour le master chez ISCOD. Il s'agit d'un back-end avec Spring Boot permettant de gérer des utilisateurs, des projets, des tâches et des notifications via une API REST, avec une base de données PostgreSQL ainsi qu'un front-end avec Angular et Tailwind. Grâce à ce projet, j'ai pu notamment travaillé sur des mécanismes d'authentification grâce au token et mettre en place toute la configuration de sécurité de mon projet.",
           result:
             "Résultat : conception d’une API REST, gestion de la persistance des données avec JPA et intégration de tests ainsi qu’un pipeline CI/CD.",
           link: '/real/ci-cd-deploy',
@@ -100,7 +100,7 @@ Ce qui rend Spring Boot intéressant est son faible couplage (le service dépend
 
 Je ne pense pas être expert mais je suis à l’aise avec la mise en place de fonctionnalités classiques côté serveur. Je manque encore de recul sur des aspects plus avancés comme la sécurité avec Spring Security, l’optimisation des performances ou la mise en place d’architectures plus complexes.
       `,
-      evolution: `      Je pense que dans de futurs projets je continuerai à faire du back-end avec Spring Boot car je me suis habitué au framework.
+      evolution: `Je pense que dans de futurs projets je continuerai à faire du back-end avec Spring Boot car je me suis habitué au framework. J'ai notamment refait tout le back-end de mon application web "RBX", avec une gestion de base de données PostgreSQL.
       `,
       relatedProjects: [
         {
@@ -147,7 +147,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       ],
       selfCritique: `Je suis à l’aise sur la mise en place de conteneurs, la création de Dockerfiles et l’utilisation de docker-compose pour orchestrer une application simple.
       `,
-      evolution: `Pour l'instant, l'utilisation de Docker est un plus dans mon éventail de technologies maîtrisées, mais je ne l'utiliserai pas dans des projets personnels simples, car je n'en vois l'utilité que dans des équipes de développement ou pour des projets concrets où l'on a besoin de standardiser les environnements et de faciliter le déploiement.
+      evolution: `Pour l'instant, l'utilisation de Docker est un plus dans mon éventail de technologies maîtrisées, mais je ne l'utiliserai pas dans des projets personnels simples, car je n'en vois l'utilité que dans des équipes de développement ou pour des projets concrets où l'on a besoin de standardiser les environnements et de faciliter le déploiement. Cependant, c'est essentiel dans le travail en équipe et en entreprise, alors je ne compte pas laisser mes compétences rouiller au fil du temps !
       `,
       relatedProjects: [
         {
@@ -190,7 +190,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       evolution: `
       Je veux continuer à renforcer cette compétence, car c'est  un bon moyen de sécuriser les parcours critiques dans des applications métier.
 
-      Je souhaite aussi progresser sur la stratégie de test : savoir quoi tester en priorité, jusqu'où aller dans le détail, et comment garder une suite de tests rapide, lisible et fiable. Mon objectif n'est pas seulement d'écrire plus de tests, mais d'écrire des tests qui aident réellement à maintenir le projet dans le temps.
+      Je souhaite aussi progresser sur la stratégie de test : savoir quoi tester en priorité, jusqu'où aller dans le détail, et comment garder une suite de tests rapide, lisible et fiable. Mon objectif n'est pas seulement d'écrire plus de tests, mais d'écrire des tests qui aident réellement à maintenir le projet dans le temps. Notamment, je compte instaurer des tests dans la conception de RBX.
       `,
       relatedProjects: [
         {
@@ -206,7 +206,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
     summary:
       "Compétence humaine pour expliquer clairement les besoins, partager l'avancement et coordonner le travail.",
     icon: '💬',
-    level: 95,
+    level: 55,
     type: 'soft',
     article: {
       definition: `
@@ -233,7 +233,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       evolution: `
       Je veux continuer à développer une communication plus directe et plus utile au projet. Pour moi, ça passe par des comptes rendus plus clairs, des questions mieux préparées et une meilleure capacité à alerter tôt quand un besoin n'est pas assez précis.
 
-      À terme, j'aimerais être capable de faire le lien naturellement entre les profils techniques et les profils métier, sans perdre les détails importants d'un côté comme de l'autre.
+      À terme, j'aimerais être capable de faire le lien naturellement entre les profils techniques et les profils métier, sans perdre les détails importants d'un côté comme de l'autre. Cela implique bien entendu une plus grande implication dans les échanges, dans mes différents projets en entreprise
       `,
       relatedProjects: [
         {
@@ -277,7 +277,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
       evolution: `
       Je veux continuer à devenir plus régulier dans ma manière de collaborer : mieux documenter ce que je fais, donner de la visibilité plus tôt, et ne pas attendre qu'un sujet soit terminé pour en parler.
 
-      Mon objectif est d'être quelqu'un sur qui une équipe peut compter, pas seulement pour produire du code, mais aussi pour fiabiliser le travail collectif.
+      Mon objectif est d'être quelqu'un sur qui une équipe peut compter, pas seulement pour produire du code, mais aussi pour fiabiliser le travail collectif. Des retours de mon équipe serait un plus pour savoir si je me dirige dans la bonne direction.
       `,
       relatedProjects: [
         {
@@ -336,7 +336,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
     summary:
       'Compétence humaine pour comprendre un problème, structurer la réflexion et proposer des solutions fiables.',
     icon: '🧠',
-    level: 90,
+    level: 75,
     type: 'soft',
     article: {
       definition: `
@@ -389,10 +389,11 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
         {
           title: "Développement d'un jeu vidéo sur le cyberharcèlement - Cybergarde",
           description: `
-            Dans le cadre d'une mission avec le collège Louise Michel de Lille, j'ai pu proposer des ateliers autour du cyberharcèlement, comment le reconnaître, les formes qu'il peut prendre, les actions qu'il faut adopter mais aussi les biais qui permettent à ces formes de violence de continuer.
+            Dans le cadre d'une mission avec le collège Louise Michel de Lille, j'ai pu proposer des ateliers autour du cyberharcèlement, comment le reconnaître, les formes qu'il peut prendre, les actions qu'il faut adopter mais aussi les biais qui permettent à ces formes de violence de continuer. Pour programmer un visual novel (c'est le nom du genre de jeux que j'ai codé) il faut autant prendre en compte l'écriture que la programmation. On programme principalement des scènes avec des embranchements. Comme un très grand arbre généalogique qui mène à différentes branches selon le choix du joueur. Il faut donc enregistrer chaque décision du joueur, et créer des scènes qui correspondent à son choix. C'est un travail d'architecture massif, c'est pour ça qu'un jeu d'une durée de 30 minutes prend énormément de temps à coder. Pour une simple scène dans le visual novel "Muv Luv Extra", énormément de travail a été pris en compte à chaque moment du jeu.
+
           `,
           result:
-            `Le projet fut passionnant, autant d'un point de vue humain que technique. Ce travail m'a permis de mettre à rude épreuve mes compétences en communication, mon travail d'équipe et mon adaptabilité. J'ai dû prendre le rôle de "chef de projet" afin de cadrer la conception du jeu tout en restant ouvert aux suggestions de ma très jeune équipe. C'était aussi humainement enrichissant, puisque cela m'a permis de comprendre la jeunesse d'aujourd'hui, ses aspirations et les épreuves qu'elle peut rencontrer dans un monde hyperconnecté.`,
+            `Le projet fut passionnant, autant d'un point de vue humain que technique. Ce travail m'a permis de mettre à rude épreuve mes compétences en communication, mon travail d'équipe et mon adaptabilité. J'ai dû prendre le rôle de "chef de projet" afin de cadrer la conception du jeu tout en restant ouvert aux suggestions de ma très jeune équipe. C'était aussi humainement enrichissant, puisque cela m'a permis de comprendre la jeunesse d'aujourd'hui, ses aspirations et les épreuves qu'elle peut rencontrer dans un monde hyperconnecté. Afin que le jeu soit utilisé à des fins éducatives, j'ai pu le faire confirmer auprès du corps enseignant et play tester par le groupe qui a aidé à sa conception.`,
           link: '/real/cybergarde',
         }
       ],
@@ -401,7 +402,7 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
 
       `,
       evolution: `
-      Le potentiel de Python reste à explorer, et je sais que de nombreux programmes sont possibles en Python.
+      Le potentiel de Python reste à explorer, et je sais que de nombreux programmes sont possibles en Python. J'aimerais notamment coder un jeu encore plus poussé et beaucoup plus techniquement challengeant. Un autre projet m'intéresse particulièrement, celui de créer un web scraper pour trouver les meilleurs offres lorsque je cherche des jeux vidéos. Et oui, je suis un grand collectionneur ! Le potentiel de l'IA est aussi fort intéressant dans la conception de modèle agentique, et j'aimerais en concevoir une sur mon système sans avoir à passer par un services tiers.
       `,
       relatedProjects: [
         {
@@ -416,8 +417,8 @@ En termes de DevOps on peut parler des pipelines CI/CD qui permettent d’automa
     slug: 'organisation',
     summary:
       'Compétence humaine pour planifier sa charge de travail ainsi que son environnement de travail.',
-    icon: '🧠',
-    level: 90,
+    icon: '⏲️',
+    level: 30,
     type: 'soft',
     article: {
       definition: `

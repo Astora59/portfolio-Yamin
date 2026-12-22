@@ -33,8 +33,13 @@ export class RealisationDetailComponent implements OnInit {
     },
     'rbx': {
       accent: '#a35210',
-      soft: 'rgba(167, 139, 250, 0.18)',
-      glow: 'rgba(167, 139, 250, 0.14)',
+      soft: 'rgba(163, 82, 16, 0.18)',
+      glow: 'rgba(163, 82, 16, 0.14)',
+    },
+    'prime-monabanq': {
+      accent: '#0AFFED',
+      soft: 'rgba(10, 255, 237, 0.18)',
+      glow: 'rgba(10, 255, 237, 0.14)',
     }
   }
 
@@ -59,7 +64,7 @@ export class RealisationDetailComponent implements OnInit {
       return {}
     }
 
-    const tone = this.realisationTones[realisation.slug] ?? this.realisationTones['plateforme-consultation-metier']
+    const tone = this.realisationTones[realisation.slug] ?? this.realisationTones['ci-cd-deploy']
 
     return {
       '--real-accent': tone.accent,

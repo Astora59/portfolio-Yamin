@@ -151,7 +151,7 @@ export const PARCOURS_STEPS: ParcoursStep[] = [
     relatedRealisations: [
       {
         label: 'Cybergarde',
-        link: 'Cybergarde',
+        link: 'cybergarde',
       }
     ],
     subtitle: 'Master Expert en Ingénierie du Logiciel',
@@ -163,6 +163,7 @@ export const PARCOURS_STEPS: ParcoursStep[] = [
     article: {
       context:
         `
+        <img src="assets/vegacy.jpg" alt="logo Vegacy">
         Durant ma formation à ISCOD, dans le cadre du master Expert en Ingénierie du Logiciel, j’ai approfondi la gestion de projet, le développement full-stack (Angular, Java / Spring, TypeScript), les tests, le DevOps (Docker, CI/CD, Kubernetes), l’architecture logicielle, la sécurité, ainsi que les méthodes agiles et la communication en environnement professionnel.
         Durant mon alternance chez Vegacy, je suis intervenu en tant que développeur full-stack sur des applications liées à la gestion d'événements e-sportifs.`,
       workDone:
@@ -179,6 +180,12 @@ export const PARCOURS_STEPS: ParcoursStep[] = [
     period: '2025-2026',
     slug: 'iscod-monabanq',
     title: 'ISCOD / Monabanq',
+    relatedRealisations: [
+      {
+        label: 'Monabanq',
+        link: 'prime-monabanq',
+      }
+    ],
     detailTitleHtml:
       '<a class="parcours-link parcours-link--school" href="https://www.iscod.fr/?utm_source=google-branding&utm_medium=cpc&utm_campaign=ISCOD&utm_term=%2Biscod&gad_source=1&gad_campaignid=9492102615&gclid=Cj0KCQjwy_fOBhC6ARIsAHKFB79uivLwgaSXcra1QkGfrGp1-lBWWdXUSceKhQG0FYC1wfA3V4V1AOcaAtd4EALw_wcB" target="_blank" rel="noopener noreferrer">ISCOD</a><span class="parcours-title-separator"> / </span><a class="parcours-link parcours-link--company" href="https://www.monabanq.com/fr/index.html" target="_blank" rel="noopener noreferrer">Monabanq</a>',  
     subtitle: 'Master Expert en Ingénierie du Logiciel',
@@ -190,6 +197,7 @@ export const PARCOURS_STEPS: ParcoursStep[] = [
     article: {
       context:
         `
+        <img src="assets/logo.svg" alt="logo Monabanq">
         Durant ma formation à ISCOD, dans le cadre du master Expert en Ingénierie du Logiciel, j’ai approfondi la gestion de projet, le développement full-stack (Angular, Java / Spring, TypeScript), les tests, le DevOps (Docker, CI/CD, Kubernetes), l’architecture logicielle, la sécurité, ainsi que les méthodes agiles et la communication en environnement professionnel.
         Durant mon alternance chez Vegacy, je suis intervenu en tant que développeur full-stack sur des applications liées à la gestion d'événements e-sportifs.`,
       workDone:

@@ -111,7 +111,7 @@ Avec des fonds, de la patience et une bonne équipe, il serait possible de faire
       <h3>Objectif principal</h3>
       Le but principal de ce projet a été d'explorer les mécaniques principales de Java en créant des éléments en utilisant des classes, et de tester JPanel, qui permet d'afficher des images en Java.
       <h3>Contexte </h3>
-      À une certaine époque, l'horreur sur Internet était tout simplement omniprésente. Ce mouvement a été principalement porté par les YouTubeurs de l'époque, en particulier PewDiePie et Markiplier. Ces créateurs ont permis à de nombreuses personnes de découvrir les jeux d'horreur. On a vu alors une explosion de jeux réalisés par des développeurs indépendants : parfois intriguants, parfois très ennuyants, mais toujours conçus avec amour et passion. Pour mon premier jeu codé en Java, j'ai trouvé intéressant de faire écho à cette époque du jeu vidéo qui m'est nostalgique.
+      À une certaine époque, l'horreur sur Internet était tout simplement omniprésente. Ce mouvement a été principalement porté par les YouTubeurs de l'époque, en particulier PewDiePie et Markiplier. Ces créateurs ont permis à de nombreuses personnes de découvrir les jeux d'horreur. On a vu alors une explosion de jeux réalisés par des développeurs indépendants : parfois intriguants, parfois très ennuyants, mais toujours conçus avec amour et passion. Pour mon premier jeu codé en Java, j'ai trouvé intéressant de faire écho à cette époque du jeu vidéo qui m'est nostalgique. Le jeu est donc un clône d'un grand classique de cette période : slender man.
 
       `,
       steps: `
@@ -121,12 +121,44 @@ Avec des fonds, de la patience et une bonne équipe, il serait possible de faire
         <article class="real-timeline-item">
           <h4>Conception du moteur graphique</h4>
           <p>J'ai commencé à programmer le comportement de la fenêtre principale de l'application, ainsi que du moteur graphique et de la distance d'affichage.</p>
+          <p>package main;
+
+import javax.swing.*;
+
+public class Main {
+
+    public static void main(String[] args) {
+      JFrame window = new JFrame(); </br>
+   
+      window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+      //la taille de la fenêtre ne peut être modifié
+      window.setResizable(false);
+      window.setTitle("just a regular game"); </br>
+
+      GamePanel gamePanel = new GamePanel();
+      window.add(gamePanel); </br>
+
+      window.pack(); </br>
+
+
+      window.setLocationRelativeTo(null);
+      window.setVisible(true); </br>
+
+      gamePanel.setupGame();
+      gamePanel.startGameThread(); </br>
+    } </br>
+
+}
+</p>
         </article>
 
         <article class="real-timeline-item">
           <h4>Création et animation des sprites</h4>
           <p>J'ai créé les sprites et les ai animés. J'ai créé une classe joueur et une classe monstre, et j'ai défini le comportement de chacune avec un écouteur d'événements qui affiche un sprite spécifique en fonction de la touche pressée.</p>
-        </article>
+          <img src="assets/down1.png">
+          <img src="assets/EasterEgg2.png">
+
+          </article>
 
         <article class="real-timeline-item">
           <h4>Définition de la carte</h4>
@@ -137,6 +169,7 @@ Avec des fonds, de la patience et une bonne équipe, il serait possible de faire
         <article class="real-timeline-item">
           <h4>Placement des objets et du son</h4>
           <p>Comme dans le jeu Slender, il y a 8 œufs à trouver sur la carte. J'ai défini la musique du jeu et l'effet sonore joué lorsqu'on récupère un objet.</p>
+          <img src="assets/EasterEgg2.png">
         </article>
 
         <article class="real-timeline-item">
@@ -259,8 +292,8 @@ Avec des fonds, de la patience et une bonne équipe, il serait possible de faire
       'Un site web qui permet de répertorier les artistes divers du nord de la France.',
     externalLink: {
       label: 'Découvrir le site',
-      url: 'https://github.com/Astora59/rbx_react',
-      spotlightTitle: "Site web codé en React",
+      url: 'https://github.com/Astora59/RBX-angular-java',
+      spotlightTitle: "Site web codé en Angular et Java spring boot",
       spotlightDescription:
         "Un site web qui met en avant les talents du Nord de la France, en particulier de la ville de Roubaix.",
     },
@@ -320,71 +353,84 @@ Avec des fonds, de la patience et une bonne équipe, il serait possible de faire
       },
     ],
   },
-  {
+ {
     title: `Réalisation de la page prime - Monabanq`,
     slug: 'prime-monabanq',
     shortDescription:
-      'Une page web qui permet de savoir quel prime Monabanq le client a obtenu',
+      'Une page web qui permet de savoir quelle prime de bienvenue Monabanq le client a obtenue',
     externalLink: {
       label: 'Découvrir le site',
       url: 'https://www.monabanq.com/fr/ma-prime.html',
-      spotlightTitle: "Site web codé en HTML, CSS, JS et ACE",
+      spotlightTitle: 'Site web codé en HTML, CSS, JS et ACE',
       spotlightDescription:
-        "Une page web qui permet de savoir quel prime Monabanq le client a obtenu",
+        'Une page web qui permet de savoir quelle prime de bienvenue Monabanq le client a obtenue',
     },
     article: {
       presentation: `
-        Étant musicien et ayant côtoyé divers artistes de ma région, j'ai constaté qu'il existe énormément de talents incroyables qui méritent d'avoir leur place.
+        Monabanq propose à ses nouveaux clients une prime de bienvenue dont le montant dépend de leur offre. Le besoin était simple à énoncer : permettre à chaque client de découvrir, depuis une page dédiée, la prime qu'il a obtenue et comment son offre se compose.
       `,
       objectives: `
-      <h3>Objectif principal</h3>
-      Beaucoup d'artistes de la région du Nord méritent une attention toute particulière, dans un contexte où on laisse plus s'exprimer l'intelligence artificielle générative que la voix des artistes. Je voulais donc faire une application qui mettrait en avant ces talents.
+      Afin d'alléger la charge des conseillers Monabanq, qui étaient assez souvent sollicités pour les modalités des primes de bienvenue, une partie de la FAQ y était dédiée. Cependant elle restait assez floue pour les clients, et ils continuèrent d'appeler les conseillers. Après plusieurs réunions entre les équipes de développement web, de CRM et data, nous avons convenu d'une solution : exploiter un JSON contenant les primes et leurs modalités. La tâche m'a été confiée afin de participer à un projet concret et impactant.
 
+      <h3>Objectif principal</h3>
+      Créer une page claire et rassurante qui affiche au client le montant de sa prime de bienvenue ("Jusqu'à X € offerts"), lui rappelle la composition de son offre et l'oriente vers un conseiller s'il a des questions. La page devait être personnalisée, fiable sur les montants affichés et cohérente avec le reste du site Monabanq.
       `,
       steps: `
       <h3>Organisation du travail</h3>
-      Le travail consistait en deux parties principales : la conception de la base de données et le développement du site web.
+      Le travail consistait en deux parties principales : l'intégration de la page (structure, style, responsive) et sa logique dynamique, c'est-à-dire la récupération et l'affichage des données de la prime du client.
       <h3>Chronologie de mon parcours sur le projet</h3><div class="real-timeline">
         <article class="real-timeline-item">
-          <h4>Conception des maquettes</h4>
-          <p>J'ai commencé par la conception des maquettes du site, ce que j'aimerais afficher, et comment l'afficher. Pour ce faire,  j'ai utilisé Figma.</p>
+          <h4>Analyse du besoin et du contenu à afficher</h4>
+          <p>J'ai commencé par comprendre ce que la page devait montrer : le titre "Prime de bienvenue", le montant obtenu, le rappel de la composition de l'offre, le bloc "D'autres questions ?" et les mentions légales.</p>
         </article>
 
         <article class="real-timeline-item">
-          <h4>Répertorier les artistes que je voulais mettre en avant</h4>
-          <p>Après quelques recherches et des connaissances que j'avais déjà, j'ai créé une base des artistes que je voulais mettre en avant.</p>
+          <h4>Intégration HTML et CSS</h4>
+          <p>J'ai intégré la structure de la page en HTML et la mise en forme en CSS, en respectant l'identité visuelle de Monabanq et en vérifiant l'affichage sur mobile comme sur ordinateur.</p>
         </article>
 
         <article class="real-timeline-item">
-          <h4>Définition de la structure de données avec MongoDB</h4>
-          <p>Afin de concevoir le back-end, il m'a fallu définir la structure de la base de données. Cela passe par des questions telles que : quoi mettre en avant ? Pourquoi les mettre en avant ? Après une certaine introspection, j'ai défini les données dans un fichier JSON.</p>
-          
+          <h4>Affichage dynamique de la prime en JavaScript</h4>
+          <p>J'ai programmé en JavaScript l'affichage du montant propre à chaque client, avec un état de chargement ("Chargement en cours") le temps de récupérer les données. Pour faire simple, chaque nouveau client a une prime, qu'on peut savoir par leur données personnelles. L'équipe data attribue un identifiant GAME à ce client, et en accédant à la page prime (côté client), on lui affiche une page avec un paramètre d'URL qui correspond à sa prime. S'il n'est pas client mais bien prospect, il peut accéder à la version prospect de cette page, qui affiche la dernière prime en cours.</p>
         </article>
 
         <article class="real-timeline-item">
-          <h4>Conception du backend avec Node et Express</h4>
-          <p>Je me suis chargé de la programmation de la partie back-end, ainsi que de la connexion avec la base de données. J'ai utilisé Node et Express.</p>
+          <h4>Gestion des cas particuliers</h4>
+          <p>Je me suis assuré que la page reste cohérente selon les situations : offre différente, montant variable, données indisponibles. L'affichage d'un mauvais montant aurait un impact direct sur la confiance du client.</p>
         </article>
 
         <article class="real-timeline-item">
-          <h4>Programmation du front-end</h4>
-          <p>Après avoir défini les routes de mon API, j'ai commencé la programmation du front-end. J'ai utilisé React.</p>
+          <h4>Tests et mise en ligne</h4>
+          <p>J'ai testé la page sur différents navigateurs et tailles d'écran avant sa mise en ligne, puis corrigé les derniers détails d'affichage.</p>
+        </article>
+
+        <article class="real-timeline-item">
+          <h4>Version refonte graphique</h4>
+          <p>Suite à la refonte du site web et le déploiement du design system, la structure de données du JSON a dû changer : permettant d'avoir des catégories de conditions de primes, en fonction de quand une action doit être effectuée.</p>
         </article>
       </div>
       `,
-      results: `C'est un de mes premiers gros projets personnels et je suis assez fier du résultat. J'ai malheureusement dû arrêter le projet suite à énormément de changements personnels, mais je sais que ce projet a des bases solides que je voudrais poursuivre.`,
-      future: `Je pense qu'il existe des possibilités de poursuite intéressantes, notamment la mise en place d'une base de données dynamique où chacun pourrait ajouter ses talents. J'aimerais me replonger dans ce projet dès que possible, et pourquoi pas en faire une version plus axée sur le métal !`,
+      results: `La page est en ligne sur le site de Monabanq et affiche à chaque client la prime de bienvenue qui lui correspond. C'est un projet concret, destiné à de vrais utilisateurs, qui m'a appris à travailler avec des contraintes de fiabilité, de lisibilité et d'image de marque. L'impact concret de ce projet a été d'alléger la charge des conseillers, qui ont donc reçu beaucoup moins d'appels concernant les primes. La communication par mail avec les prospects et les clients incluent directement l'URL de la prime.`,
+      future: `Je vois plusieurs pistes d'amélioration : des tests automatisés sur l'affichage des montants, une meilleure accessibilité et des animations légères pour rendre la découverte de la prime plus engageante. Cependant, le milieu bancaire empêche pas mal de propositions, notamment un système de gamification rendant plus encourageant l'exécution des conditions des sous-primes.`,
     },
     relatedSkills: [
       {
-        label: 'React',
-        link: 'React',
-      }
+        label: 'Adaptabilité & autonomie',
+        link: 'adaptabilite-autonomie',
+      },
+      {
+        label: 'Esprit d\'analyse & rigueur',
+        link: 'analyse-rigueur',
+      },
+      {
+        label: 'Sens de l\'organisation',
+        link: 'organisation',
+      },
     ],
     relatedParcours: [
       {
-        label: 'openclassrooms',
-        link: 'openclassrooms',
+        label: 'monabanq',
+        link: 'iscod-monabanq',
       },
     ],
   }

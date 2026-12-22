@@ -17,7 +17,8 @@ export class RealisationsComponent {
     'ci-cd-deploy',
     'just-an-easter-game',
     'cybergarde', 
-    'rbx'
+    'rbx',
+    'prime-monabanq'
   ]
 
   realisations = this.realisationOrder
@@ -44,11 +45,16 @@ export class RealisationsComponent {
       accent: '#a35210',
       soft: 'rgba(167, 139, 250, 0.18)',
       glow: 'rgba(167, 139, 250, 0.14)',
+    },
+    'prime-monabanq': {
+      accent: '#0AFFED',
+      soft: 'rgba(167, 139, 250, 0.18)',
+      glow: 'rgba(167, 139, 250, 0.14)',
     }
   }
 
   getToneStyle(slug: string): Record<string, string> {
-    const tone = this.realisationTones[slug] ?? this.realisationTones['plateforme-consultation-metier']
+    const tone = this.realisationTones[slug] ?? this.realisationTones['ci-cd-deploy']
 
     return {
       '--real-accent': tone.accent,
